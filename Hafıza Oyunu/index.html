@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+
+
+
+<html>
+
+<head>
+    <title>Hafıza Oyunu</title>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+</head>
+
+
+<body>
+    <h1>Hafıza Oyunu</h1>
+    <span>Yazan sayı dizisini aklında tutmaya çalış ve aşağı yaz.</span>
+    
+    <p class="difficultyText">Zorluk</p>
+
+    <div class="difficulty-container">
+        <div class="difficulty" id="buttonEasy">Kolay</div>
+        <div class="difficulty" id="buttonNormal">Normal</div> <!--href eklenecek-->
+        <div class="difficulty" id="buttonHard">Zor</div>
+    </div>
+
+    <script src="difficulty.js"></script>
+    
+    <div class="heart-container">
+        <div id="heart1" class="heart"></div>
+        <div id="heart2" class="heart"></div>
+        <div id="heart3" class="heart"></div>
+    </div>
+
+    <div class="numberArea" id="numberArea">
+        <div type="text" id="number1" class="number"></div>
+        <div type="text" id="number2" class="number"></div>
+        <div type="text" id="number3" class="number"></div>
+        <div type="text" id="number4" class="number"></div>
+        <div type="text" id="number5" class="number"></div>
+    </div>
+
+    <div class="trueNumber" id="trueNumber">0</div>
+
+    <input type="text" id="input" class="input" placeholder="Yukarıdaki sayıyı yazın.">
+    
+    <div id="loseBox" class="loseBox">Kaybettiniz
+        <p>Bi dahakine daha hızlı gör.</p>
+        <p id="puan"></p>
+        <div class="button" id="tryagainButton" onclick="restartGame()">Yeniden Dene</div>
+    </div>
+    <div id="winBox" class="loseBox">Kazandınız!
+        <p>Tebrikler, refleksleriniz ve görme hızınız çok iyi!</p>
+        <p id="puan2"></p>
+        <p id="hearts2"></p>
+        <div class="button" id="playagainButton" onclick="restartGame()">Tekrar Oyna</div>
+        <div class="button" id="harderButton">Daha Zoru</div>
+    </div>
+    
+    <div id="arkaplan" class="background"></div>
+
+    <audio id="shatter" src="shatter.mp3"></audio>
+    <audio id="correct" src="correct.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+
+
+
+</html>
